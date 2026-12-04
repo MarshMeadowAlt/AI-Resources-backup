@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/AI-Resources](https://github.com/MarshMeadow/AI-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # AI Resources (Free + Open Source + Paid)
 
 Curated resources for learning and using AI.  
